@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-22T12:46+00:00",
+ "maj": "2026-11-23T15:08+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -278,10 +278,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-11-22",
+   "periode": "2026-11-23",
    "serie": [
     [
-     "2026-11-22",
+     "2026-11-23",
      2.5
     ]
    ],
@@ -294,10 +294,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-11-22",
+   "periode": "2026-11-23",
    "serie": [
     [
-     "2026-11-22",
+     "2026-11-23",
      2.65
     ]
    ],
@@ -309,7 +309,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-11-22",
+  "date": "2026-11-23",
   "total": 574,
   "groupes": [
    {
@@ -377,8 +377,18 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-11-22",
+  "date": "2026-11-23",
   "items": [
+   {
+    "titre": "Lutte contre le changement climatique : échec de la COP31",
+    "lien": "https://www.vie-publique.fr/en-bref/305275-lutte-contre-le-changement-climatique-echec-de-la-cop31?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-11-23"
+   },
+   {
+    "titre": "Construction des bâtiments des collectivités locales : des propositions pour simplifier les normes",
+    "lien": "https://www.vie-publique.fr/en-bref/305445-construction-des-batiments-des-collectivites-des-normes-simplifier?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-11-23"
+   },
    {
     "titre": "Droits des enfants à l'ère numérique : une forte demande d'accompagnement",
     "lien": "https://www.vie-publique.fr/en-bref/305400-droits-des-enfants-et-numerique-un-fort-besoin-daccompagnement?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -418,24 +428,19 @@
     "titre": "Le patrimoine économique national en hausse de 1,2% en 2025",
     "lien": "https://www.vie-publique.fr/en-bref/305398-le-patrimoine-economique-national-en-legere-hausse-en-2025?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-11-19"
-   },
-   {
-    "titre": "Présidentielle : quelles règles pour les sondages d'opinion ?",
-    "lien": "https://www.vie-publique.fr/eclairage/23927-presidentielle-quelles-regles-pour-les-sondages-dopinion?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-18"
-   },
-   {
-    "titre": "Cinq pays de l'UE vont établir des centres pour migrants illégaux au Rwanda",
-    "lien": "https://www.vie-publique.fr/en-bref/305358-cinq-pays-de-lue-vont-etablir-des-centres-pour-migrants-au-rwanda?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-18"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-11-22",
+  "date": "2026-11-23",
   "items": [
+   {
+    "titre": "Loi du 21 novembre 2026 pour retrouver la confiance et l'équilibre dans les rapports locatifs",
+    "lien": "https://www.vie-publique.fr/loi/301319-loi-encadrement-des-loyers-equilibre-rapports-locatifs-21-novembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-11-23"
+   },
    {
     "titre": "Proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions",
     "lien": "https://www.vie-publique.fr/loi/303979-presomption-legitime-defense-police-forces-de-lordre-proposition-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
@@ -454,11 +459,6 @@
    {
     "titre": "Proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
     "lien": "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-20"
-   },
-   {
-    "titre": "Proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs",
-    "lien": "https://www.vie-publique.fr/loi/301319-proposition-de-loi-encadrement-des-loyers-equilibre-rapports-locatifs?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-11-20"
    },
    {
