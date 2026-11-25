@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-24T15:06+00:00",
+ "maj": "2026-11-25T14:47+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -278,10 +278,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-11-24",
+   "periode": "2026-11-25",
    "serie": [
     [
-     "2026-11-24",
+     "2026-11-25",
      2.5
     ]
    ],
@@ -294,10 +294,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-11-24",
+   "periode": "2026-11-25",
    "serie": [
     [
-     "2026-11-24",
+     "2026-11-25",
      2.65
     ]
    ],
@@ -309,7 +309,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-11-24",
+  "date": "2026-11-25",
   "total": 574,
   "groupes": [
    {
@@ -377,8 +377,28 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-11-24",
+  "date": "2026-11-25",
   "items": [
+   {
+    "titre": "Violences faites aux femmes : le HCE s'intéresse au sort des femmes en migration",
+    "lien": "https://www.vie-publique.fr/en-bref/305489-violences-faites-aux-femmes-rapport-hce-femmes-en-migration?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-11-25"
+   },
+   {
+    "titre": "Usagers : des inégalités d'accès aux services publics",
+    "lien": "https://www.vie-publique.fr/en-bref/305474-usagers-des-inegalites-dacces-aux-services-publics?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-11-25"
+   },
+   {
+    "titre": "Approvisionnement électrique : les prévisions pour l'hiver 2026-2027",
+    "lien": "https://www.vie-publique.fr/en-bref/305485-approvisionnement-electrique-previsions-pour-lhiver-2026-2027?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-11-25"
+   },
+   {
+    "titre": "Évaluations nationales 2026 : quels résultats ?",
+    "lien": "https://www.vie-publique.fr/en-bref/305452-evaluations-scolaires-nationales-2026-quels-resultats?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-11-24"
+   },
    {
     "titre": "Implantation de data centers : la France est-elle attractive ?",
     "lien": "https://www.vie-publique.fr/en-bref/305338-implantation-de-data-centers-la-france-est-elle-attractive?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -408,34 +428,19 @@
     "titre": "Systèmes d'armes autonomes : vers un cadre juridique international ?",
     "lien": "https://www.vie-publique.fr/questions-reponses/305328-systemes-darmes-autonomes-vers-un-cadre-juridique-international?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-11-23"
-   },
-   {
-    "titre": "Droits des enfants à l'ère numérique : une forte demande d'accompagnement",
-    "lien": "https://www.vie-publique.fr/en-bref/305400-droits-des-enfants-et-numerique-un-fort-besoin-daccompagnement?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-20"
-   },
-   {
-    "titre": "Cour internationale de justice, Cour pénale internationale... comment fonctionne la justice internationale ?",
-    "lien": "https://www.vie-publique.fr/questions-reponses/285794-la-justice-internationale-competences-et-fonctionnement?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-20"
-   },
-   {
-    "titre": "Fiscalité locale : les recommandations du Conseil des prélèvements obligatoires",
-    "lien": "https://www.vie-publique.fr/en-bref/305399-fiscalite-locale-quelles-pistes-de-reforme?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-20"
-   },
-   {
-    "titre": "Présidentielle 2027 : les recommandations de l'Arcom sur le temps de parole des candidats",
-    "lien": "https://www.vie-publique.fr/en-bref/305421-presidentielle-2027-recommandations-arcom-sur-le-temps-de-parole?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-19"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-11-24",
+  "date": "2026-11-25",
   "items": [
+   {
+    "titre": "Projet de loi de finances de fin de gestion pour 2026",
+    "lien": "https://www.vie-publique.fr/loi/305234-projet-de-loi-de-finances-de-fin-de-gestion-pour-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-11-25"
+   },
    {
     "titre": "Loi du 21 novembre 2026 pour retrouver la confiance et l'équilibre dans les rapports locatifs",
     "lien": "https://www.vie-publique.fr/loi/301319-loi-encadrement-des-loyers-equilibre-rapports-locatifs-21-novembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
@@ -459,11 +464,6 @@
    {
     "titre": "Proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
     "lien": "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-20"
-   },
-   {
-    "titre": "Projet de loi de finances de fin de gestion pour 2026",
-    "lien": "https://www.vie-publique.fr/loi/305234-projet-de-loi-de-finances-de-fin-de-gestion-pour-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-11-20"
    },
    {
