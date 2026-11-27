@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-26T14:11+00:00",
+ "maj": "2026-11-27T14:09+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -278,10 +278,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-11-25",
+   "periode": "2026-11-27",
    "serie": [
     [
-     "2026-11-25",
+     "2026-11-27",
      2.5
     ]
    ],
@@ -294,10 +294,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-11-25",
+   "periode": "2026-11-27",
    "serie": [
     [
-     "2026-11-25",
+     "2026-11-27",
      2.65
     ]
    ],
@@ -309,7 +309,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-11-26",
+  "date": "2026-11-27",
   "total": 574,
   "groupes": [
    {
@@ -377,8 +377,28 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-11-26",
+  "date": "2026-11-27",
   "items": [
+   {
+    "titre": "PIB et pouvoir d'achat dans les pays de la zone euro : où se situe la France ?",
+    "lien": "https://www.vie-publique.fr/eclairage/305500-pib-pouvoir-achat-dans-la-zone-euro-ou-se-situe-la-france?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-11-27"
+   },
+   {
+    "titre": "Système de retraite : que préconise la Cour des comptes pour revenir à l'équilibre financier ?",
+    "lien": "https://www.vie-publique.fr/en-bref/305512-systeme-de-retraite-les-preconisations-de-la-cour-des-comptes?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-11-27"
+   },
+   {
+    "titre": "UE : adoption du budget pour l'année 2027",
+    "lien": "https://www.vie-publique.fr/en-bref/305513-union-europeenne-adoption-du-budget-2027?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-11-26"
+   },
+   {
+    "titre": "Conflit au Moyen-Orient : des effets durables sur le secteur de l'énergie",
+    "lien": "https://www.vie-publique.fr/en-bref/305491-crise-du-detroit-dormuz-des-effets-durables-sur-lenergie?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-11-26"
+   },
    {
     "titre": "Villes moyennes : des pistes pour mieux répondre aux réalités territoriales",
     "lien": "https://www.vie-publique.fr/en-bref/305484-villes-moyennes-comment-mieux-repondre-aux-realites-territoriales?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -408,34 +428,39 @@
     "titre": "Approvisionnement électrique : les prévisions pour l'hiver 2026-2027",
     "lien": "https://www.vie-publique.fr/en-bref/305485-approvisionnement-electrique-previsions-pour-lhiver-2026-2027?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-11-25"
-   },
-   {
-    "titre": "Évaluations nationales 2026 : quels résultats ?",
-    "lien": "https://www.vie-publique.fr/en-bref/305452-evaluations-scolaires-nationales-2026-quels-resultats?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-24"
-   },
-   {
-    "titre": "Implantation de data centers : la France est-elle attractive ?",
-    "lien": "https://www.vie-publique.fr/en-bref/305338-implantation-de-data-centers-la-france-est-elle-attractive?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-24"
-   },
-   {
-    "titre": "Délinquance contre les élus : 7 infractions pour 100 élus en 2023",
-    "lien": "https://www.vie-publique.fr/en-bref/305467-delinquance-lencontre-des-elus-7-infractions-pour-100-elus-en-2023?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-24"
-   },
-   {
-    "titre": "Sommet entre l'UE et le Royaume-Uni : un début de rapprochement ?",
-    "lien": "https://www.vie-publique.fr/en-bref/305439-sommet-ue-royaume-uni-le-debut-dun-rapprochement?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-23"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-11-26",
+  "date": "2026-11-27",
   "items": [
+   {
+    "titre": "Proposition de loi visant à mettre fin au devoir conjugal",
+    "lien": "https://www.vie-publique.fr/loi/301841-proposition-de-loi-visant-mettre-fin-au-devoir-conjugal?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-11-27"
+   },
+   {
+    "titre": "Loi du 26 novembre 2026 visant à renforcer l'effectivité des droits voisins des éditeurs et des agences de presse",
+    "lien": "https://www.vie-publique.fr/loi/302620-droits-voisins-des-editeurs-et-agences-de-presse-loi-26-novembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-11-27"
+   },
+   {
+    "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
+    "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-11-27"
+   },
+   {
+    "titre": "Projet de loi visant la relance et la décentralisation du logement",
+    "lien": "https://www.vie-publique.fr/loi/303813-relance-logement-projet-de-loi-jeanbrun?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-11-27"
+   },
+   {
+    "titre": "Projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne en matière économique, financière, énergétique, de consommation, de santé et de travail",
+    "lien": "https://www.vie-publique.fr/loi/305499-dispositions-dadaptation-au-droit-de-lue-projet-de-loi-ddadue-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-11-26"
+   },
    {
     "titre": "Projet de loi de finances de fin de gestion pour 2026",
     "lien": "https://www.vie-publique.fr/loi/305234-projet-de-loi-de-finances-de-fin-de-gestion-pour-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
@@ -467,34 +492,9 @@
     "date": "2026-11-20"
    },
    {
-    "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
-    "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-19"
-   },
-   {
     "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
     "lien": "https://www.vie-publique.fr/loi/295752-projet-de-loi-resilience-infrastructures-critiques-cybersecurite?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-11-18"
-   },
-   {
-    "titre": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
-    "lien": "https://www.vie-publique.fr/loi/302735-epargne-salariale-deblocage-exceptionnel-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-17"
-   },
-   {
-    "titre": "Projet de loi organique et projet de loi ordinaire portant diverses dispositions relatives à l'intégrité publique",
-    "lien": "https://www.vie-publique.fr/loi/305324-dispositions-relatives-lintegrite-publique-projet-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-12"
-   },
-   {
-    "titre": "Projet de loi visant à renforcer l'investissement publicitaire dans les services de presse en ligne d'information politique et générale",
-    "lien": "https://www.vie-publique.fr/loi/305305-financement-presse-en-ligne-investissement-publicitaire-projet-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-12"
-   },
-   {
-    "titre": "Proposition de loi visant à protéger les demandeurs de logement contre les sollicitations sexuelles abusives",
-    "lien": "https://www.vie-publique.fr/loi/305267-proposition-de-loi-demandeurs-logement-sollicitations-sexuelles-abusives?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-06"
    }
   ]
  },
