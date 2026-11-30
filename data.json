@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T13:40+00:00",
+ "maj": "2026-11-30T15:57+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -129,12 +129,12 @@
    "label": "Croissance du PIB",
    "unite": "%",
    "explication": "Évolution du PIB en volume par rapport au trimestre précédent.",
-   "valeur": -0.1,
+   "valeur": -0.2,
    "periode": "2026-Q3",
    "serie": [
     [
      "2024-Q4",
-     -0.1
+     0.0
     ],
     [
      "2025-Q1",
@@ -162,7 +162,7 @@
     ],
     [
      "2026-Q3",
-     -0.1
+     -0.2
     ]
    ],
    "provisoire": false,
@@ -278,10 +278,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-11-29",
+   "periode": "2026-11-30",
    "serie": [
     [
-     "2026-11-29",
+     "2026-11-30",
      2.5
     ]
    ],
@@ -294,10 +294,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-11-29",
+   "periode": "2026-11-30",
    "serie": [
     [
-     "2026-11-29",
+     "2026-11-30",
      2.65
     ]
    ],
@@ -309,7 +309,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "total": 574,
   "groupes": [
    {
@@ -377,8 +377,13 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
+   {
+    "titre": "Nouvelle-Calédonie : les évolutions du statut depuis 1946",
+    "lien": "https://www.vie-publique.fr/eclairage/294113-nouvelle-caledonie-les-evolutions-du-statut-depuis-1946-chronologie?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-11-30"
+   },
    {
     "titre": "Jeux Olympiques et Paralympiques 2024 : quel héritage matériel et immatériel ?",
     "lien": "https://www.vie-publique.fr/en-bref/305544-jeux-olympiques-et-paralympiques-paris-2024-quel-heritage?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -423,19 +428,34 @@
     "titre": "Protection contre les polluants éternels dans l'UE : un cadre juridique inadapté",
     "lien": "https://www.vie-publique.fr/en-bref/305490-lutte-contre-les-pfas-dans-lue-un-cadre-juridique-insuffisant?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-11-26"
-   },
-   {
-    "titre": "Bénévolat des actifs : comment rendre plus efficaces les dispositifs de soutien ?",
-    "lien": "https://www.vie-publique.fr/en-bref/305440-engagement-benevole-des-actifs-quelles-pistes-damelioration?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-25"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
+   {
+    "titre": "Proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales",
+    "lien": "https://www.vie-publique.fr/loi/305557-pharmacies-dans-les-communes-rurales-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-11-30"
+   },
+   {
+    "titre": "Projet de loi de finances pour 2027",
+    "lien": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-11-30"
+   },
+   {
+    "titre": "Loi du 27 novembre 2026 visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer",
+    "lien": "https://www.vie-publique.fr/loi/297577-lutter-contre-la-vie-chere-en-outre-mer-loi-lurel-27-novembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-11-30"
+   },
+   {
+    "titre": "Proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions",
+    "lien": "https://www.vie-publique.fr/loi/303979-presomption-legitime-defense-police-forces-de-lordre-proposition-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-11-30"
+   },
    {
     "titre": "Proposition de loi visant à mettre fin au devoir conjugal",
     "lien": "https://www.vie-publique.fr/loi/301841-proposition-de-loi-visant-mettre-fin-au-devoir-conjugal?egn-publisher=dila_vp&egn-name=informer_rss_lois",
@@ -472,29 +492,9 @@
     "date": "2026-11-23"
    },
    {
-    "titre": "Proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions",
-    "lien": "https://www.vie-publique.fr/loi/303979-presomption-legitime-defense-police-forces-de-lordre-proposition-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-21"
-   },
-   {
-    "titre": "Proposition de loi visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer",
-    "lien": "https://www.vie-publique.fr/loi/297577-lutter-contre-la-vie-chere-en-outre-mer-proposition-de-loi-lurel?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-20"
-   },
-   {
     "titre": "Proposition de loi visant à exercer l'accès à l'emploi, pérenniser et étendre progressivement l'expérimentation Territoires zéro chômeur longue durée comme solution de retour à l'emploi pour les personnes privées durablement d'emploi",
     "lien": "https://www.vie-publique.fr/loi/301807-emploi-territoires-zero-chomeur-longue-duree-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-11-20"
-   },
-   {
-    "titre": "Proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
-    "lien": "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-20"
-   },
-   {
-    "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
-    "lien": "https://www.vie-publique.fr/loi/295752-projet-de-loi-resilience-infrastructures-critiques-cybersecurite?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-18"
    }
   ]
  },
