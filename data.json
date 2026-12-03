@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T22:58+00:00",
+ "maj": "2026-12-03T04:07+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -69,8 +69,8 @@
    "label": "Taux de chômage",
    "unite": "%",
    "explication": "Part des personnes actives sans emploi qui en cherchent un (définition du BIT, corrigé des variations saisonnières).",
-   "valeur": 8.5,
-   "periode": "2026-09",
+   "valeur": 8.3,
+   "periode": "2026-10",
    "serie": [
     [
      "2025-10",
@@ -78,7 +78,7 @@
     ],
     [
      "2025-11",
-     7.9
+     8.0
     ],
     [
      "2025-12",
@@ -86,7 +86,7 @@
     ],
     [
      "2026-01",
-     8.0
+     8.1
     ],
     [
      "2026-02",
@@ -114,11 +114,15 @@
     ],
     [
      "2026-08",
-     8.3
+     8.2
     ],
     [
      "2026-09",
-     8.5
+     8.3
+    ],
+    [
+     "2026-10",
+     8.3
     ]
    ],
    "provisoire": false,
@@ -278,10 +282,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-12-01",
+   "periode": "2026-12-03",
    "serie": [
     [
-     "2026-12-01",
+     "2026-12-03",
      2.5
     ]
    ],
@@ -294,10 +298,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-12-01",
+   "periode": "2026-12-03",
    "serie": [
     [
-     "2026-12-01",
+     "2026-12-03",
      2.65
     ]
    ],
@@ -309,7 +313,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "total": 574,
   "groupes": [
    {
@@ -377,8 +381,23 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "items": [
+   {
+    "titre": "Bien-être animal : une préoccupation croissante",
+    "lien": "https://www.vie-publique.fr/eclairage/18774-bien-etre-animal-une-preoccupation-croissante?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-02"
+   },
+   {
+    "titre": "Conduites suicidaires en 2025 : une tendance à la hausse chez les 11-24 ans",
+    "lien": "https://www.vie-publique.fr/en-bref/305565-conduites-suicidaires-en-2025-une-hausse-chez-les-11-24-ans?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-02"
+   },
+   {
+    "titre": "Énergie : 2,45 milliards d'euros investis dans la recherche et le développement en 2025",
+    "lien": "https://www.vie-publique.fr/en-bref/305581-energie-plus-de-2-milliards-deuros-investis-dans-la-recherche-en-2025?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-02"
+   },
    {
     "titre": "Énergie, environnement, IA... Les data centers en sept questions",
     "lien": "https://www.vie-publique.fr/questions-reponses/297730-energie-environnement-ia-les-data-centers-en-sept-questions?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -400,6 +419,11 @@
     "date": "2026-12-01"
    },
    {
+    "titre": "Expulsion de ressortissants étrangers délinquants : quels sont les pouvoirs de la CEDH ?",
+    "lien": "https://www.vie-publique.fr/eclairage/299176-expulsion-de-ressortissants-etrangers-delinquants-pouvoirs-de-la-cedh?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-01"
+   },
+   {
     "titre": "Nouvelle-Calédonie : les évolutions du statut depuis 1946",
     "lien": "https://www.vie-publique.fr/eclairage/294113-nouvelle-caledonie-les-evolutions-du-statut-depuis-1946-chronologie?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-11-30"
@@ -408,34 +432,19 @@
     "titre": "Jeux Olympiques et Paralympiques 2024 : quel héritage matériel et immatériel ?",
     "lien": "https://www.vie-publique.fr/en-bref/305544-jeux-olympiques-et-paralympiques-paris-2024-quel-heritage?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-11-27"
-   },
-   {
-    "titre": "Communes de moins de 25 000 habitants : quelle perception de la sécurité informatique ?",
-    "lien": "https://www.vie-publique.fr/en-bref/305523-communes-de-moins-de-25-000-habitants-quelle-cybersecurite?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-27"
-   },
-   {
-    "titre": "Convention citoyenne sur les finances publiques : début des travaux le 27 novembre 2026",
-    "lien": "https://www.vie-publique.fr/en-bref/305180-convention-citoyenne-sur-les-finances-publiques-debut-des-travaux?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-27"
-   },
-   {
-    "titre": "PIB et pouvoir d'achat dans les pays de la zone euro : où se situe la France ?",
-    "lien": "https://www.vie-publique.fr/eclairage/305500-pib-pouvoir-achat-dans-la-zone-euro-ou-se-situe-la-france?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-27"
-   },
-   {
-    "titre": "Système de retraite : que préconise la Cour des comptes pour revenir à l'équilibre financier ?",
-    "lien": "https://www.vie-publique.fr/en-bref/305512-systeme-de-retraite-les-preconisations-de-la-cour-des-comptes?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-27"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "items": [
+   {
+    "titre": "Proposition de loi visant à reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation",
+    "lien": "https://www.vie-publique.fr/loi/301926-essais-nucleaires-reconnaissance-des-victimes-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-02"
+   },
    {
     "titre": "Proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national",
     "lien": "https://www.vie-publique.fr/loi/305571-proposition-de-loi-interdictions-de-detenir-un-animal-fichier-national?egn-publisher=dila_vp&egn-name=informer_rss_lois",
@@ -490,11 +499,6 @@
     "titre": "Projet de loi visant la relance et la décentralisation du logement",
     "lien": "https://www.vie-publique.fr/loi/303813-relance-logement-projet-de-loi-jeanbrun?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-11-27"
-   },
-   {
-    "titre": "Projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne en matière économique, financière, énergétique, de consommation, de santé et de travail",
-    "lien": "https://www.vie-publique.fr/loi/305499-dispositions-dadaptation-au-droit-de-lue-projet-de-loi-ddadue-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-26"
    }
   ]
  },
