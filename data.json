@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T04:07+00:00",
+ "maj": "2026-12-04T05:27+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -282,10 +282,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-12-03",
+   "periode": "2026-12-04",
    "serie": [
     [
-     "2026-12-03",
+     "2026-12-04",
      2.5
     ]
    ],
@@ -298,10 +298,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-12-03",
+   "periode": "2026-12-04",
    "serie": [
     [
-     "2026-12-03",
+     "2026-12-04",
      2.65
     ]
    ],
@@ -313,7 +313,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "total": 574,
   "groupes": [
    {
@@ -381,8 +381,28 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
+   {
+    "titre": "Dépenses de défense : des fragilités identifiées par la Cour des comptes",
+    "lien": "https://www.vie-publique.fr/en-bref/305586-depenses-de-defense-des-fragilites-identifiees-par-la-cour-des-comptes?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-03"
+   },
+   {
+    "titre": "Internet et IA : deux usages en expansion",
+    "lien": "https://www.vie-publique.fr/en-bref/305612-internet-et-ia-deux-usages-en-expansion?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-03"
+   },
+   {
+    "titre": "Chômage : une réalité pour près de 80% des personnes au cours de leur vie",
+    "lien": "https://www.vie-publique.fr/en-bref/305598-chomage-une-realite-pour-pres-de-80-des-personnes-durant-leur-vie?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-03"
+   },
+   {
+    "titre": "La Convention pour la prévention et la répression du crime de génocide en 6 questions",
+    "lien": "https://www.vie-publique.fr/questions-reponses/300003-convention-prevention-et-repression-crime-de-genocide-en-6-questions?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-03"
+   },
    {
     "titre": "Bien-être animal : une préoccupation croissante",
     "lien": "https://www.vie-publique.fr/eclairage/18774-bien-etre-animal-une-preoccupation-croissante?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -412,34 +432,34 @@
     "titre": "Population française : un pic démographique en 2037 avec 69,8 millions d'habitants",
     "lien": "https://www.vie-publique.fr/en-bref/305560-population-francaise-un-pic-demographique-en-2037?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-01"
-   },
-   {
-    "titre": "Décentralisation : vers une nouvelle réforme territoriale ?",
-    "lien": "https://www.vie-publique.fr/eclairage/302333-decentralisation-vers-une-nouvelle-reforme-territoriale?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-01"
-   },
-   {
-    "titre": "Expulsion de ressortissants étrangers délinquants : quels sont les pouvoirs de la CEDH ?",
-    "lien": "https://www.vie-publique.fr/eclairage/299176-expulsion-de-ressortissants-etrangers-delinquants-pouvoirs-de-la-cedh?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-01"
-   },
-   {
-    "titre": "Nouvelle-Calédonie : les évolutions du statut depuis 1946",
-    "lien": "https://www.vie-publique.fr/eclairage/294113-nouvelle-caledonie-les-evolutions-du-statut-depuis-1946-chronologie?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-30"
-   },
-   {
-    "titre": "Jeux Olympiques et Paralympiques 2024 : quel héritage matériel et immatériel ?",
-    "lien": "https://www.vie-publique.fr/en-bref/305544-jeux-olympiques-et-paralympiques-paris-2024-quel-heritage?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-11-27"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
+   {
+    "titre": "Proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile",
+    "lien": "https://www.vie-publique.fr/loi/289228-maisons-fissurees-retrait-gonflement-argile-proposition-de-loi-rousseau?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-03"
+   },
+   {
+    "titre": "Proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples et des femmes engagées dans une démarche d'assistance médicale à la procréation",
+    "lien": "https://www.vie-publique.fr/node/305630?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-03"
+   },
+   {
+    "titre": "Proposition de loi interdisant la cession d'animaux de compagnie dans les foires, salons et autres manifestations",
+    "lien": "https://www.vie-publique.fr/loi/305629-proposition-de-loi-interdiction-cession-animaux-de-compagnie-foires?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-03"
+   },
+   {
+    "titre": "Projet de loi visant la relance et la décentralisation du logement",
+    "lien": "https://www.vie-publique.fr/loi/303813-relance-logement-projet-de-loi-jeanbrun?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-03"
+   },
    {
     "titre": "Proposition de loi visant à reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation",
     "lien": "https://www.vie-publique.fr/loi/301926-essais-nucleaires-reconnaissance-des-victimes-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
@@ -479,26 +499,6 @@
     "titre": "Proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions",
     "lien": "https://www.vie-publique.fr/loi/303979-presomption-legitime-defense-police-forces-de-lordre-proposition-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-11-30"
-   },
-   {
-    "titre": "Proposition de loi visant à mettre fin au devoir conjugal",
-    "lien": "https://www.vie-publique.fr/loi/301841-proposition-de-loi-visant-mettre-fin-au-devoir-conjugal?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-27"
-   },
-   {
-    "titre": "Loi du 26 novembre 2026 visant à renforcer l'effectivité des droits voisins des éditeurs et des agences de presse",
-    "lien": "https://www.vie-publique.fr/loi/302620-droits-voisins-des-editeurs-et-agences-de-presse-loi-26-novembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-27"
-   },
-   {
-    "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
-    "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-27"
-   },
-   {
-    "titre": "Projet de loi visant la relance et la décentralisation du logement",
-    "lien": "https://www.vie-publique.fr/loi/303813-relance-logement-projet-de-loi-jeanbrun?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-11-27"
    }
   ]
  },
