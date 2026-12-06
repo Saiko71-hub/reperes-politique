@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T13:37+00:00",
+ "maj": "2026-12-06T13:49+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -313,7 +313,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "total": 574,
   "groupes": [
    {
@@ -381,7 +381,7 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
    {
     "titre": "Prévention des risques technologiques et industriels : l'essentiel en 7 questions",
@@ -438,7 +438,7 @@
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
    {
     "titre": "Proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance",
@@ -502,5 +502,8 @@
    }
   ]
  },
- "erreurs": []
+ "erreurs": [
+  "bce_depot: HTTP Error 503: Service Temporarily Unavailable",
+  "bce_refi: HTTP Error 503: Service Temporarily Unavailable"
+ ]
 }
