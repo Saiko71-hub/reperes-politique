@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T18:14+00:00",
+ "maj": "2026-12-10T19:59+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -282,10 +282,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-12-09",
+   "periode": "2026-12-10",
    "serie": [
     [
-     "2026-12-09",
+     "2026-12-10",
      2.5
     ]
    ],
@@ -298,10 +298,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-12-09",
+   "periode": "2026-12-10",
    "serie": [
     [
-     "2026-12-09",
+     "2026-12-10",
      2.65
     ]
    ],
@@ -313,18 +313,18 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "total": 574,
   "groupes": [
    {
     "abrev": "RN",
     "nom": "Rassemblement National",
-    "sieges": 119
+    "sieges": 120
    },
    {
     "abrev": "EPR",
     "nom": "Ensemble pour la République",
-    "sieges": 90
+    "sieges": 89
    },
    {
     "abrev": "LFI-NFP",
@@ -381,8 +381,38 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "items": [
+   {
+    "titre": "Nucléaire : annonce de la construction de huit nouveaux réacteurs EPR2",
+    "lien": "https://www.vie-publique.fr/en-bref/305719-nucleaire-construction-de-8-reacteurs-epr2-supplementaires?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-10"
+   },
+   {
+    "titre": "Pratiques numériques dans les pays de l'OCDE : état des lieux en 2026",
+    "lien": "https://www.vie-publique.fr/en-bref/305688-pratiques-numeriques-dans-les-pays-de-locde-etat-des-lieux-en-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-10"
+   },
+   {
+    "titre": "Crise humanitaire au Soudan du Sud : une aide de l'UE de 94 millions d'euros",
+    "lien": "https://www.vie-publique.fr/en-bref/305687-lue-verse-94-millions-deuros-daides-au-soudan-du-sud-en-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-10"
+   },
+   {
+    "titre": "Six questions sur l'accès aux origines personnelles",
+    "lien": "https://www.vie-publique.fr/questions-reponses/271170-six-questions-sur-lacces-aux-origines-personnelles?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-09"
+   },
+   {
+    "titre": "Élection présidentielle : les règles pour les parrainages des candidats",
+    "lien": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-09"
+   },
+   {
+    "titre": "Aliments ultra-transformés : quelles conséquences sur l'environnement ?",
+    "lien": "https://www.vie-publique.fr/en-bref/305661-aliments-ultra-transformes-quelles-consequences-sur-lenvironnement?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-09"
+   },
    {
     "titre": "Investissement financier : 12% de détenteurs de crypto-actifs en 2026",
     "lien": "https://www.vie-publique.fr/en-bref/305657-investissement-financier-12-de-detenteurs-de-crypto-actifs-en-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -402,52 +432,52 @@
     "titre": "Surpopulation carcérale : quels leviers pour améliorer le système pénitentiaire ?",
     "lien": "https://www.vie-publique.fr/en-bref/305599-surpopulation-carcerale-quels-leviers-daction?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-07"
-   },
-   {
-    "titre": "Réunion de l'OTAN du 2 décembre 2026 : un soutien réaffirmé à l'Ukraine",
-    "lien": "https://www.vie-publique.fr/en-bref/305638-reunion-de-lotan-du-2-decembre-2026-soutien-reaffirme-lukraine?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-07"
-   },
-   {
-    "titre": "Écoles, collèges et lycées : baisse du nombre d'élèves à la rentrée 2026",
-    "lien": "https://www.vie-publique.fr/en-bref/305650-premier-et-second-degres-baisse-des-effectifs-la-rentree-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-07"
-   },
-   {
-    "titre": "Prévention des risques technologiques et industriels : l'essentiel en 7 questions",
-    "lien": "https://www.vie-publique.fr/questions-reponses/270872-dispositifs-de-prevention-des-risques-technologiques-et-industriels?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-04"
-   },
-   {
-    "titre": "Aides à l'apprentissage : la mise en garde de la Cour des comptes contre la fraude",
-    "lien": "https://www.vie-publique.fr/en-bref/305636-aides-lapprentissage-la-mise-en-garde-de-la-cour-des-comptes?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-04"
-   },
-   {
-    "titre": "Appareil productif en 2024 : deux tiers du chiffre d'affaires générés par 0,1% des entreprises",
-    "lien": "https://www.vie-publique.fr/en-bref/305628-appareil-productif-francais-en-2024-une-forte-concentration?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-04"
-   },
-   {
-    "titre": "Personnes vivant avec le VIH : comment lutter contre la sérophobie ?",
-    "lien": "https://www.vie-publique.fr/en-bref/305611-personnes-vivant-avec-le-vih-des-discriminations-mieux-prevenir?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-04"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "items": [
    {
-    "titre": "Proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
-    "lien": "https://www.vie-publique.fr/loi/303206-violences-sexuelles-information-victimes-liberation-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-08"
+    "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+    "lien": "https://www.vie-publique.fr/loi/295752-projet-de-loi-resilience-infrastructures-critiques-cybersecurite?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-10"
    },
    {
     "titre": "Proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
     "lien": "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-10"
+   },
+   {
+    "titre": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+    "lien": "https://www.vie-publique.fr/loi/302735-epargne-salariale-deblocage-exceptionnel-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-10"
+   },
+   {
+    "titre": "Proposition de loi visant à mettre fin au devoir conjugal",
+    "lien": "https://www.vie-publique.fr/loi/301841-proposition-de-loi-visant-mettre-fin-au-devoir-conjugal?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-10"
+   },
+   {
+    "titre": "Projet de loi de finances pour 2027",
+    "lien": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-10"
+   },
+   {
+    "titre": "Projet de loi relatif à la protection des enfants",
+    "lien": "https://www.vie-publique.fr/loi/303379-protection-des-enfants-projet-de-loi-2026-ase-controle-periscolaire?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-10"
+   },
+   {
+    "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
+    "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-09"
+   },
+   {
+    "titre": "Proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+    "lien": "https://www.vie-publique.fr/loi/303206-violences-sexuelles-information-victimes-liberation-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-08"
    },
    {
@@ -461,11 +491,6 @@
     "date": "2026-12-08"
    },
    {
-    "titre": "Projet de loi relatif à la protection des enfants",
-    "lien": "https://www.vie-publique.fr/loi/303379-protection-des-enfants-projet-de-loi-2026-ase-controle-periscolaire?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-07"
-   },
-   {
     "titre": "Proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance",
     "lien": "https://www.vie-publique.fr/loi/302753-politique-dadaptation-au-changement-climatique-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-04"
@@ -474,36 +499,8 @@
     "titre": "Proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
     "lien": "https://www.vie-publique.fr/loi/305634-proposition-de-loi-panier-denrees-alimentaires-vendues-prix-coutant?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-04"
-   },
-   {
-    "titre": "Proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage",
-    "lien": "https://www.vie-publique.fr/loi/305632-proposition-de-loi-reparation-des-prejudices-traite-esclavage?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-04"
-   },
-   {
-    "titre": "Proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
-    "lien": "https://www.vie-publique.fr/loi/288664-fraudes-artistiques-proposition-de-loi-fialaire?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-04"
-   },
-   {
-    "titre": "Loi du 3 décembre 2026 de finances de fin de gestion pour 2026",
-    "lien": "https://www.vie-publique.fr/loi/305234-loi-de-finances-de-fin-de-gestion-pour-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-04"
-   },
-   {
-    "titre": "Proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile",
-    "lien": "https://www.vie-publique.fr/loi/289228-maisons-fissurees-retrait-gonflement-argile-proposition-de-loi-rousseau?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-03"
-   },
-   {
-    "titre": "Proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples et des femmes engagées dans une démarche d'assistance médicale à la procréation",
-    "lien": "https://www.vie-publique.fr/loi/305630-proposition-de-loi-diagnostic-preimplantatoire-embryons-pma?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-03"
    }
   ]
  },
- "erreurs": [
-  "actus: HTTP Error 503: Service Unavailable",
-  "lois: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
