@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T19:59+00:00",
+ "maj": "2026-12-11T21:13+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -282,10 +282,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-12-10",
+   "periode": "2026-12-11",
    "serie": [
     [
-     "2026-12-10",
+     "2026-12-11",
      2.5
     ]
    ],
@@ -298,10 +298,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-12-10",
+   "periode": "2026-12-11",
    "serie": [
     [
-     "2026-12-10",
+     "2026-12-11",
      2.65
     ]
    ],
@@ -313,7 +313,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "total": 574,
   "groupes": [
    {
@@ -381,8 +381,28 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
+   {
+    "titre": "Gestation pour autrui (GPA) : quelles sont les évolutions du droit ?",
+    "lien": "https://www.vie-publique.fr/eclairage/18636-gestation-pour-autrui-gpa-quelles-sont-les-evolutions-du-droit?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-11"
+   },
+   {
+    "titre": "Les 150 ans de l'École de guerre",
+    "lien": "https://www.vie-publique.fr/en-bref/305749-les-150-ans-de-lecole-de-guerre?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-11"
+   },
+   {
+    "titre": "Livret de développement durable : quelles évolutions proposées par la Cour des comptes ?",
+    "lien": "https://www.vie-publique.fr/en-bref/305721-ldds-quelles-evolutions-pour-ce-livret-depargne?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-11"
+   },
+   {
+    "titre": "Qu'est-ce que le Pacte européen sur la migration et l'asile entré en vigueur le 12 juin 2026 ?",
+    "lien": "https://www.vie-publique.fr/questions-reponses/302670-pacte-de-lunion-europeenne-sur-la-migration-et-lasile-en-7-questions?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-11"
+   },
    {
     "titre": "Nucléaire : annonce de la construction de huit nouveaux réacteurs EPR2",
     "lien": "https://www.vie-publique.fr/en-bref/305719-nucleaire-construction-de-8-reacteurs-epr2-supplementaires?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -412,34 +432,39 @@
     "titre": "Aliments ultra-transformés : quelles conséquences sur l'environnement ?",
     "lien": "https://www.vie-publique.fr/en-bref/305661-aliments-ultra-transformes-quelles-consequences-sur-lenvironnement?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-09"
-   },
-   {
-    "titre": "Investissement financier : 12% de détenteurs de crypto-actifs en 2026",
-    "lien": "https://www.vie-publique.fr/en-bref/305657-investissement-financier-12-de-detenteurs-de-crypto-actifs-en-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-08"
-   },
-   {
-    "titre": "Recherche et innovation : des signes de décrochage estime la Cour des comptes",
-    "lien": "https://www.vie-publique.fr/en-bref/305646-recherche-des-signes-de-decrochage-estime-la-cour-des-comptes?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-08"
-   },
-   {
-    "titre": "Des besoins d'électrification en hausse pour atteindre la neutralité carbone en 2050",
-    "lien": "https://www.vie-publique.fr/en-bref/305635-accelerer-lelectrification-pour-atteindre-la-neutralite-carbone-en-2050?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-08"
-   },
-   {
-    "titre": "Surpopulation carcérale : quels leviers pour améliorer le système pénitentiaire ?",
-    "lien": "https://www.vie-publique.fr/en-bref/305599-surpopulation-carcerale-quels-leviers-daction?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-07"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
+   {
+    "titre": "Projet de loi de finances pour 2027",
+    "lien": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-11"
+   },
+   {
+    "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
+    "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-11"
+   },
+   {
+    "titre": "Proposition de loi visant à la nationalisation d'ArcelorMittal France afin de préserver la souveraineté industrielle de la France",
+    "lien": "https://www.vie-publique.fr/loi/301119-proposition-de-loi-nationalisation-arcelormittal?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-11"
+   },
+   {
+    "titre": "Proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie",
+    "lien": "https://www.vie-publique.fr/loi/305744-eco-pret-taux-zero-eco-ptz-renovation-energetique-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-11"
+   },
+   {
+    "titre": "Proposition de loi visant à conforter la filière cinématographique en France",
+    "lien": "https://www.vie-publique.fr/loi/292986-filiere-du-cinema-proposition-de-loi-2024?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-11"
+   },
    {
     "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
     "lien": "https://www.vie-publique.fr/loi/295752-projet-de-loi-resilience-infrastructures-critiques-cybersecurite?egn-publisher=dila_vp&egn-name=informer_rss_lois",
@@ -461,19 +486,9 @@
     "date": "2026-12-10"
    },
    {
-    "titre": "Projet de loi de finances pour 2027",
-    "lien": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-10"
-   },
-   {
     "titre": "Projet de loi relatif à la protection des enfants",
     "lien": "https://www.vie-publique.fr/loi/303379-protection-des-enfants-projet-de-loi-2026-ase-controle-periscolaire?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-10"
-   },
-   {
-    "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
-    "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-09"
    },
    {
     "titre": "Proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
@@ -484,21 +499,6 @@
     "titre": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
     "lien": "https://www.vie-publique.fr/loi/301951-communes-nouvelles-creation-et-fonctionnement-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-08"
-   },
-   {
-    "titre": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
-    "lien": "https://www.vie-publique.fr/loi/301655-moyens-daction-de-lagrasc-et-expert-judiciaire-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-08"
-   },
-   {
-    "titre": "Proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance",
-    "lien": "https://www.vie-publique.fr/loi/302753-politique-dadaptation-au-changement-climatique-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-04"
-   },
-   {
-    "titre": "Proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
-    "lien": "https://www.vie-publique.fr/loi/305634-proposition-de-loi-panier-denrees-alimentaires-vendues-prix-coutant?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-04"
    }
   ]
  },
