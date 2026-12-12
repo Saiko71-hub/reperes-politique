@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T21:13+00:00",
+ "maj": "2026-12-12T19:56+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -282,10 +282,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-12-11",
+   "periode": "2026-12-12",
    "serie": [
     [
-     "2026-12-11",
+     "2026-12-12",
      2.5
     ]
    ],
@@ -298,10 +298,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-12-11",
+   "periode": "2026-12-12",
    "serie": [
     [
-     "2026-12-11",
+     "2026-12-12",
      2.65
     ]
    ],
@@ -381,7 +381,7 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
    {
     "titre": "Gestation pour autrui (GPA) : quelles sont les évolutions du droit ?",
@@ -438,7 +438,7 @@
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
    {
     "titre": "Projet de loi de finances pour 2027",
@@ -502,5 +502,7 @@
    }
   ]
  },
- "erreurs": []
+ "erreurs": [
+  "assemblee: HTTP Error 504: Gateway Time-out"
+ ]
 }
