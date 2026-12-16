@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T21:23+00:00",
+ "maj": "2026-12-16T00:37+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -282,10 +282,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-12-14",
+   "periode": "2026-12-15",
    "serie": [
     [
-     "2026-12-14",
+     "2026-12-15",
      2.5
     ]
    ],
@@ -298,10 +298,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-12-14",
+   "periode": "2026-12-15",
    "serie": [
     [
-     "2026-12-14",
+     "2026-12-15",
      2.65
     ]
    ],
@@ -313,7 +313,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "total": 574,
   "groupes": [
    {
@@ -381,8 +381,28 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "items": [
+   {
+    "titre": "Éthique et neurosciences : où en est-on ?",
+    "lien": "https://www.vie-publique.fr/eclairage/18661-ethique-et-neurosciences-ou-en-est?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-15"
+   },
+   {
+    "titre": "Conférence des Nations unies sur l'eau : des engagements sur le financement de l'accès à l'eau",
+    "lien": "https://www.vie-publique.fr/en-bref/305751-conference-des-nations-unies-sur-leau-quelles-avancees?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-15"
+   },
+   {
+    "titre": "Perspectives économiques mondiales : quelle croissance en 2026 et 2027 ?",
+    "lien": "https://www.vie-publique.fr/en-bref/305752-perspectives-economiques-mondiales-quelle-croissance-en-2026-2027?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-15"
+   },
+   {
+    "titre": "Loup : que change la révision de son statut d'espèce protégée ?",
+    "lien": "https://www.vie-publique.fr/questions-reponses/299227-loup-que-change-la-revision-de-son-statut-despece-protegee?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-15"
+   },
    {
     "titre": "Taux de la dette française : des niveaux inédits depuis près de 25 ans",
     "lien": "https://www.vie-publique.fr/en-bref/304370-taux-de-la-dette-francaise-niveaux-inedits-depuis-pres-de-25-ans?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -412,38 +432,38 @@
     "titre": "Livret de développement durable : quelles évolutions proposées par la Cour des comptes ?",
     "lien": "https://www.vie-publique.fr/en-bref/305721-ldds-quelles-evolutions-pour-ce-livret-depargne?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-11"
-   },
-   {
-    "titre": "Qu'est-ce que le Pacte européen sur la migration et l'asile entré en vigueur le 12 juin 2026 ?",
-    "lien": "https://www.vie-publique.fr/questions-reponses/302670-pacte-de-lunion-europeenne-sur-la-migration-et-lasile-en-7-questions?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-11"
-   },
-   {
-    "titre": "Nucléaire : annonce de la construction de huit nouveaux réacteurs EPR2",
-    "lien": "https://www.vie-publique.fr/en-bref/305719-nucleaire-construction-de-8-reacteurs-epr2-supplementaires?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-10"
-   },
-   {
-    "titre": "Pratiques numériques dans les pays de l'OCDE : état des lieux en 2026",
-    "lien": "https://www.vie-publique.fr/en-bref/305688-pratiques-numeriques-dans-les-pays-de-locde-etat-des-lieux-en-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-10"
-   },
-   {
-    "titre": "Crise humanitaire au Soudan du Sud : une aide de l'UE de 94 millions d'euros",
-    "lien": "https://www.vie-publique.fr/en-bref/305687-lue-verse-94-millions-deuros-daides-au-soudan-du-sud-en-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-10"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "items": [
+   {
+    "titre": "Proposition de loi simplifiant l'ouverture des débits de boissons en zone rurale",
+    "lien": "https://www.vie-publique.fr/loi/297630-bistrots-en-zone-rurale-debits-de-boissons-proposition-de-loi-kasbarian?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-15"
+   },
    {
     "titre": "Projet de loi de finances pour 2027",
     "lien": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
+   },
+   {
+    "titre": "Proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+    "lien": "https://www.vie-publique.fr/loi/303206-violences-sexuelles-information-victimes-liberation-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-15"
+   },
+   {
+    "titre": "Proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
+    "lien": "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-15"
+   },
+   {
+    "titre": "Projet de loi portant diverses dispositions relatives au secteur nucléaire",
+    "lien": "https://www.vie-publique.fr/loi/304964-projet-de-loi-dispositions-relatives-au-secteur-nucleaire?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-15"
    },
    {
     "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
@@ -478,26 +498,6 @@
    {
     "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
     "lien": "https://www.vie-publique.fr/loi/295752-projet-de-loi-resilience-infrastructures-critiques-cybersecurite?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-10"
-   },
-   {
-    "titre": "Proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
-    "lien": "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-10"
-   },
-   {
-    "titre": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
-    "lien": "https://www.vie-publique.fr/loi/302735-epargne-salariale-deblocage-exceptionnel-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-10"
-   },
-   {
-    "titre": "Proposition de loi visant à mettre fin au devoir conjugal",
-    "lien": "https://www.vie-publique.fr/loi/301841-proposition-de-loi-visant-mettre-fin-au-devoir-conjugal?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-10"
-   },
-   {
-    "titre": "Projet de loi relatif à la protection des enfants",
-    "lien": "https://www.vie-publique.fr/loi/303379-protection-des-enfants-projet-de-loi-2026-ase-controle-periscolaire?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-10"
    }
   ]
