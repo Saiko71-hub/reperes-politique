@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T00:37+00:00",
+ "maj": "2026-12-16T15:33+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -282,10 +282,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-12-15",
+   "periode": "2026-12-16",
    "serie": [
     [
-     "2026-12-15",
+     "2026-12-16",
      2.5
     ]
    ],
@@ -298,10 +298,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-12-15",
+   "periode": "2026-12-16",
    "serie": [
     [
-     "2026-12-15",
+     "2026-12-16",
      2.65
     ]
    ],
@@ -384,6 +384,16 @@
   "date": "2026-12-16",
   "items": [
    {
+    "titre": "Les matières premières critiques en cinq questions",
+    "lien": "https://www.vie-publique.fr/questions-reponses/287893-matieres-premieres-critiques-une-question-strategique-pour-leurope?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-16"
+   },
+   {
+    "titre": "COP 2027 sur la haute mer : les 17 préconisations du CESE sur les océans",
+    "lien": "https://www.vie-publique.fr/en-bref/305771-cop-2027-sur-la-haute-mer-les-17-preconisations-du-cese?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-16"
+   },
+   {
     "titre": "Éthique et neurosciences : où en est-on ?",
     "lien": "https://www.vie-publique.fr/eclairage/18661-ethique-et-neurosciences-ou-en-est?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-15"
@@ -422,16 +432,6 @@
     "titre": "Gestation pour autrui (GPA) : quelles sont les évolutions du droit ?",
     "lien": "https://www.vie-publique.fr/eclairage/18636-gestation-pour-autrui-gpa-quelles-sont-les-evolutions-du-droit?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-11"
-   },
-   {
-    "titre": "Les 150 ans de l'École de guerre",
-    "lien": "https://www.vie-publique.fr/en-bref/305749-les-150-ans-de-lecole-de-guerre?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-11"
-   },
-   {
-    "titre": "Livret de développement durable : quelles évolutions proposées par la Cour des comptes ?",
-    "lien": "https://www.vie-publique.fr/en-bref/305721-ldds-quelles-evolutions-pour-ce-livret-depargne?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-11"
    }
   ]
  },
@@ -441,13 +441,33 @@
   "date": "2026-12-16",
   "items": [
    {
-    "titre": "Proposition de loi simplifiant l'ouverture des débits de boissons en zone rurale",
-    "lien": "https://www.vie-publique.fr/loi/297630-bistrots-en-zone-rurale-debits-de-boissons-proposition-de-loi-kasbarian?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-15"
-   },
-   {
     "titre": "Projet de loi de finances pour 2027",
     "lien": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-16"
+   },
+   {
+    "titre": "Projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme",
+    "lien": "https://www.vie-publique.fr/loi/304013-lutte-contre-le-racisme-et-lantisemitisme-projet-de-loi-cohesion?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-16"
+   },
+   {
+    "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
+    "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-16"
+   },
+   {
+    "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+    "lien": "https://www.vie-publique.fr/loi/295752-projet-de-loi-resilience-infrastructures-critiques-cybersecurite?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-16"
+   },
+   {
+    "titre": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+    "lien": "https://www.vie-publique.fr/loi/302735-epargne-salariale-deblocage-exceptionnel-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-16"
+   },
+   {
+    "titre": "Proposition de loi simplifiant l'ouverture des débits de boissons en zone rurale",
+    "lien": "https://www.vie-publique.fr/loi/297630-bistrots-en-zone-rurale-debits-de-boissons-proposition-de-loi-kasbarian?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-15"
    },
    {
@@ -466,11 +486,6 @@
     "date": "2026-12-15"
    },
    {
-    "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
-    "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-14"
-   },
-   {
     "titre": "Loi du 11 décembre 2026 visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance",
     "lien": "https://www.vie-publique.fr/loi/302753-politique-dadaptation-au-changement-climatique-loi-du-11-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-14"
@@ -484,21 +499,6 @@
     "titre": "Proposition de loi visant à la nationalisation d'ArcelorMittal France afin de préserver la souveraineté industrielle de la France",
     "lien": "https://www.vie-publique.fr/loi/301119-proposition-de-loi-nationalisation-arcelormittal?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-11"
-   },
-   {
-    "titre": "Proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie",
-    "lien": "https://www.vie-publique.fr/loi/305744-eco-pret-taux-zero-eco-ptz-renovation-energetique-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-11"
-   },
-   {
-    "titre": "Proposition de loi visant à conforter la filière cinématographique en France",
-    "lien": "https://www.vie-publique.fr/loi/292986-filiere-du-cinema-proposition-de-loi-2024?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-11"
-   },
-   {
-    "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
-    "lien": "https://www.vie-publique.fr/loi/295752-projet-de-loi-resilience-infrastructures-critiques-cybersecurite?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-10"
    }
   ]
  },
