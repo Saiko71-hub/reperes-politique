@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T11:10+00:00",
+ "maj": "2026-12-18T10:43+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -72,10 +72,6 @@
    "valeur": 8.3,
    "periode": "2026-10",
    "serie": [
-    [
-     "2025-10",
-     8.0
-    ],
     [
      "2025-11",
      8.0
@@ -282,10 +278,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-12-16",
+   "periode": "2026-12-18",
    "serie": [
     [
-     "2026-12-16",
+     "2026-12-18",
      2.5
     ]
    ],
@@ -298,10 +294,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-12-17",
+   "periode": "2026-12-18",
    "serie": [
     [
-     "2026-12-17",
+     "2026-12-18",
      2.65
     ]
    ],
@@ -313,7 +309,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "total": 574,
   "groupes": [
    {
@@ -503,6 +499,7 @@
   ]
  },
  "erreurs": [
-  "bce_depot: The read operation timed out"
+  "actus: HTTP Error 503: Service Unavailable",
+  "lois: HTTP Error 503: Service Unavailable"
  ]
 }
