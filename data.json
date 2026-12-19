@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T10:43+00:00",
+ "maj": "2026-12-19T10:14+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -278,10 +278,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-12-18",
+   "periode": "2026-12-19",
    "serie": [
     [
-     "2026-12-18",
+     "2026-12-19",
      2.5
     ]
    ],
@@ -294,10 +294,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-12-18",
+   "periode": "2026-12-19",
    "serie": [
     [
-     "2026-12-18",
+     "2026-12-19",
      2.65
     ]
    ],
@@ -309,7 +309,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "total": 574,
   "groupes": [
    {
@@ -377,8 +377,38 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-17",
+  "date": "2026-12-19",
   "items": [
+   {
+    "titre": "Loup : que change la révision de son statut d'espèce protégée ?",
+    "lien": "https://www.vie-publique.fr/questions-reponses/299227-loup-que-change-la-revision-de-son-statut-despece-protegee?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-18"
+   },
+   {
+    "titre": "Une IA publique de conseil en santé prévue au printemps 2027",
+    "lien": "https://www.vie-publique.fr/en-bref/305804-ia-en-sante-un-assistant-public-prevu-en-2027?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-18"
+   },
+   {
+    "titre": "Espérance de vie sans incapacité à 65 ans : 12,3 ans pour les femmes et 10,6 ans pour les hommes",
+    "lien": "https://www.vie-publique.fr/en-bref/305823-esperance-de-vie-sans-incapacite-65-ans-ou-en-est-en-2025?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-18"
+   },
+   {
+    "titre": "Sous-préfectures : d'une administration de guichet à une administration de missions",
+    "lien": "https://www.vie-publique.fr/en-bref/305806-sous-prefectures-un-recentrage-vers-une-administration-de-missions?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-18"
+   },
+   {
+    "titre": "Sommet 2026 du G20 de Miami : quel bilan ?",
+    "lien": "https://www.vie-publique.fr/en-bref/305785-sommet-2026-du-g20-de-miami-quel-bilan?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-17"
+   },
+   {
+    "titre": "Zone euro : la BCE relève son principal taux d'un quart de point, à 2,75%",
+    "lien": "https://www.vie-publique.fr/en-bref/305807-zone-euro-hausse-du-principal-taux-dun-quart-de-point-275?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-17"
+   },
    {
     "titre": "Insertion dans l'emploi des jeunes : quelle situation en France et en Europe ?",
     "lien": "https://www.vie-publique.fr/en-bref/305800-emploi-des-15-29-ans-quelle-situation-en-france-et-en-europe?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -398,47 +428,57 @@
     "titre": "COP 2027 sur la haute mer : les 17 préconisations du CESE sur les océans",
     "lien": "https://www.vie-publique.fr/en-bref/305771-cop-2027-sur-la-haute-mer-les-17-preconisations-du-cese?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-16"
-   },
-   {
-    "titre": "Éthique et neurosciences : où en est-on ?",
-    "lien": "https://www.vie-publique.fr/eclairage/18661-ethique-et-neurosciences-ou-en-est?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-15"
-   },
-   {
-    "titre": "Conférence des Nations unies sur l'eau : des engagements sur le financement de l'accès à l'eau",
-    "lien": "https://www.vie-publique.fr/en-bref/305751-conference-des-nations-unies-sur-leau-quelles-avancees?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-15"
-   },
-   {
-    "titre": "Perspectives économiques mondiales : quelle croissance en 2026 et 2027 ?",
-    "lien": "https://www.vie-publique.fr/en-bref/305752-perspectives-economiques-mondiales-quelle-croissance-en-2026-2027?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-15"
-   },
-   {
-    "titre": "Loup : que change la révision de son statut d'espèce protégée ?",
-    "lien": "https://www.vie-publique.fr/questions-reponses/299227-loup-que-change-la-revision-de-son-statut-despece-protegee?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-15"
-   },
-   {
-    "titre": "Taux de la dette française : des niveaux inédits depuis près de 25 ans",
-    "lien": "https://www.vie-publique.fr/en-bref/304370-taux-de-la-dette-francaise-niveaux-inedits-depuis-pres-de-25-ans?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-14"
-   },
-   {
-    "titre": "États généraux de la bioéthique 2026 : l'avis du Comité d'éthique (CCNE)",
-    "lien": "https://www.vie-publique.fr/en-bref/305753-etats-generaux-de-la-bioethique-2026-lavis-du-ccne?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-14"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-17",
+  "date": "2026-12-19",
   "items": [
+   {
+    "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
+    "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-19"
+   },
    {
     "titre": "Projet de loi de finances pour 2027",
     "lien": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-19"
+   },
+   {
+    "titre": "Proposition de loi visant à renforcer les garanties de gratuité et à encadrer les tarifs du stationnement dans les parkings des hôpitaux publics",
+    "lien": "https://www.vie-publique.fr/loi/301915-gratuite-des-parkings-des-hopitaux-publics-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-18"
+   },
+   {
+    "titre": "Proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions",
+    "lien": "https://www.vie-publique.fr/loi/303979-presomption-legitime-defense-police-forces-de-lordre-proposition-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-18"
+   },
+   {
+    "titre": "Projet de loi visant la relance et la décentralisation du logement",
+    "lien": "https://www.vie-publique.fr/loi/303813-relance-logement-projet-de-loi-jeanbrun?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-18"
+   },
+   {
+    "titre": "Projet de loi encadrant l'accès des mineurs aux réseaux sociaux",
+    "lien": "https://www.vie-publique.fr/loi/305805-projet-de-loi-encadrant-lacces-des-mineurs-aux-reseaux-sociaux?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-18"
+   },
+   {
+    "titre": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+    "lien": "https://www.vie-publique.fr/loi/302735-epargne-salariale-deblocage-exceptionnel-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-18"
+   },
+   {
+    "titre": "Proposition de loi visant à mettre fin au devoir conjugal",
+    "lien": "https://www.vie-publique.fr/loi/301841-proposition-de-loi-visant-mettre-fin-au-devoir-conjugal?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-17"
+   },
+   {
+    "titre": "Proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+    "lien": "https://www.vie-publique.fr/loi/303206-violences-sexuelles-information-victimes-liberation-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-17"
    },
    {
@@ -447,59 +487,16 @@
     "date": "2026-12-17"
    },
    {
-    "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
-    "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "titre": "Projet de loi relatif à la protection des enfants",
+    "lien": "https://www.vie-publique.fr/loi/303379-protection-des-enfants-projet-de-loi-2026-ase-controle-periscolaire?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-17"
    },
    {
     "titre": "Projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme",
     "lien": "https://www.vie-publique.fr/loi/304013-lutte-contre-le-racisme-et-lantisemitisme-projet-de-loi-cohesion?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-16"
-   },
-   {
-    "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
-    "lien": "https://www.vie-publique.fr/loi/295752-projet-de-loi-resilience-infrastructures-critiques-cybersecurite?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-16"
-   },
-   {
-    "titre": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
-    "lien": "https://www.vie-publique.fr/loi/302735-epargne-salariale-deblocage-exceptionnel-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-16"
-   },
-   {
-    "titre": "Proposition de loi simplifiant l'ouverture des débits de boissons en zone rurale",
-    "lien": "https://www.vie-publique.fr/loi/297630-bistrots-en-zone-rurale-debits-de-boissons-proposition-de-loi-kasbarian?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-15"
-   },
-   {
-    "titre": "Proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
-    "lien": "https://www.vie-publique.fr/loi/303206-violences-sexuelles-information-victimes-liberation-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-15"
-   },
-   {
-    "titre": "Proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
-    "lien": "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-15"
-   },
-   {
-    "titre": "Projet de loi portant diverses dispositions relatives au secteur nucléaire",
-    "lien": "https://www.vie-publique.fr/loi/304964-projet-de-loi-dispositions-relatives-au-secteur-nucleaire?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-15"
-   },
-   {
-    "titre": "Loi du 11 décembre 2026 visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance",
-    "lien": "https://www.vie-publique.fr/loi/302753-politique-dadaptation-au-changement-climatique-loi-du-11-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-14"
-   },
-   {
-    "titre": "Proposition de loi visant à reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation",
-    "lien": "https://www.vie-publique.fr/loi/301926-essais-nucleaires-reconnaissance-des-victimes-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-14"
    }
   ]
  },
- "erreurs": [
-  "actus: HTTP Error 503: Service Unavailable",
-  "lois: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
