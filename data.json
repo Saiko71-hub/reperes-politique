@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T10:18+00:00",
+ "maj": "2026-12-21T12:10+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -278,10 +278,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-12-20",
+   "periode": "2026-12-21",
    "serie": [
     [
-     "2026-12-20",
+     "2026-12-21",
      2.5
     ]
    ],
@@ -294,10 +294,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-12-20",
+   "periode": "2026-12-21",
    "serie": [
     [
-     "2026-12-20",
+     "2026-12-21",
      2.65
     ]
    ],
@@ -309,7 +309,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "total": 574,
   "groupes": [
    {
@@ -377,8 +377,13 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
+   {
+    "titre": "L'UE adopte une 22e série de sanctions à l'encontre de la Russie",
+    "lien": "https://www.vie-publique.fr/en-bref/305822-lue-adopte-un-22e-paquet-de-sanctions-lencontre-de-la-russie?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-21"
+   },
    {
     "titre": "Loup : que change la révision de son statut d'espèce protégée ?",
     "lien": "https://www.vie-publique.fr/questions-reponses/299227-loup-que-change-la-revision-de-son-statut-despece-protegee?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -423,18 +428,13 @@
     "titre": "Les matières premières critiques en cinq questions",
     "lien": "https://www.vie-publique.fr/questions-reponses/287893-matieres-premieres-critiques-une-question-strategique-pour-leurope?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-16"
-   },
-   {
-    "titre": "COP 2027 sur la haute mer : les 17 préconisations du CESE sur les océans",
-    "lien": "https://www.vie-publique.fr/en-bref/305771-cop-2027-sur-la-haute-mer-les-17-preconisations-du-cese?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-16"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
    {
     "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
