@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T12:10+00:00",
+ "maj": "2026-12-22T11:57+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -278,10 +278,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.5,
-   "periode": "2026-12-21",
+   "periode": "2026-12-22",
    "serie": [
     [
-     "2026-12-21",
+     "2026-12-22",
      2.5
     ]
    ],
@@ -294,10 +294,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.65,
-   "periode": "2026-12-21",
+   "periode": "2026-12-22",
    "serie": [
     [
-     "2026-12-21",
+     "2026-12-22",
      2.65
     ]
    ],
@@ -309,7 +309,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "total": 574,
   "groupes": [
    {
@@ -377,8 +377,23 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
+   {
+    "titre": "Centrales nucléaires en bord de rivière : la ressource en eau suffira-t-elle ?",
+    "lien": "https://www.vie-publique.fr/en-bref/305847-centrales-nucleaires-en-bord-de-riviere-auront-elles-assez-deau?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-22"
+   },
+   {
+    "titre": "Petite enfance : la baisse des naissances ne facilite pas l'accès aux modes de garde",
+    "lien": "https://www.vie-publique.fr/en-bref/305801-petite-enfance-des-inegalites-dacces-et-de-recours-aux-modes-de-garde?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-22"
+   },
+   {
+    "titre": "Populations de référence : les chiffres pour 2027",
+    "lien": "https://www.vie-publique.fr/en-bref/305840-populations-de-reference-les-chiffres-pour-2027?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-21"
+   },
    {
     "titre": "L'UE adopte une 22e série de sanctions à l'encontre de la Russie",
     "lien": "https://www.vie-publique.fr/en-bref/305822-lue-adopte-un-22e-paquet-de-sanctions-lencontre-de-la-russie?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -413,38 +428,23 @@
     "titre": "Zone euro : la BCE relève son principal taux d'un quart de point, à 2,75%",
     "lien": "https://www.vie-publique.fr/en-bref/305807-zone-euro-hausse-du-principal-taux-dun-quart-de-point-275?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-17"
-   },
-   {
-    "titre": "Insertion dans l'emploi des jeunes : quelle situation en France et en Europe ?",
-    "lien": "https://www.vie-publique.fr/en-bref/305800-emploi-des-15-29-ans-quelle-situation-en-france-et-en-europe?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-17"
-   },
-   {
-    "titre": "Près de 343 000 personnes sans domicile en France en 2025",
-    "lien": "https://www.vie-publique.fr/en-bref/305799-pres-de-343-000-personnes-sans-domicile-en-france-en-2025?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-16"
-   },
-   {
-    "titre": "Les matières premières critiques en cinq questions",
-    "lien": "https://www.vie-publique.fr/questions-reponses/287893-matieres-premieres-critiques-une-question-strategique-pour-leurope?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-16"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
-   {
-    "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
-    "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-19"
-   },
    {
     "titre": "Projet de loi de finances pour 2027",
     "lien": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-19"
+    "date": "2026-12-22"
+   },
+   {
+    "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
+    "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-22"
    },
    {
     "titre": "Proposition de loi visant à renforcer les garanties de gratuité et à encadrer les tarifs du stationnement dans les parkings des hôpitaux publics",
