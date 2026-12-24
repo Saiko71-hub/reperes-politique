@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T11:43+00:00",
+ "maj": "2026-12-24T11:49+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -278,10 +278,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.75,
-   "periode": "2026-12-23",
+   "periode": "2026-12-24",
    "serie": [
     [
-     "2026-12-23",
+     "2026-12-24",
      2.75
     ]
    ],
@@ -294,10 +294,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.9,
-   "periode": "2026-12-23",
+   "periode": "2026-12-24",
    "serie": [
     [
-     "2026-12-23",
+     "2026-12-24",
      2.9
     ]
    ],
@@ -309,7 +309,7 @@
  "assemblee": {
   "source": "Assemblée nationale – open data (députés en exercice)",
   "url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "total": 574,
   "groupes": [
    {
@@ -377,8 +377,23 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
+   {
+    "titre": "ONU : nomination de Catherine Pollard comme Secrétaire générale par intérim",
+    "lien": "https://www.vie-publique.fr/en-bref/305866-onu-nomination-de-la-secretaire-generale-par-interim?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-24"
+   },
+   {
+    "titre": "Calendrier électoral : les dates de l'élection présidentielle 2027 sont avancées",
+    "lien": "https://www.vie-publique.fr/en-bref/303896-election-presidentielle-2027-les-dates-sont-avancees?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-23"
+   },
+   {
+    "titre": "Élection présidentielle : les règles pour les parrainages des candidats",
+    "lien": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-23"
+   },
    {
     "titre": "Pesticides : quelle mise en oeuvre de l'obligation d'information des riverains ?",
     "lien": "https://www.vie-publique.fr/en-bref/305850-pesticides-comment-ameliorer-linformation-des-populations?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -413,29 +428,44 @@
     "titre": "L'UE adopte une 22e série de sanctions à l'encontre de la Russie",
     "lien": "https://www.vie-publique.fr/en-bref/305822-lue-adopte-un-22e-paquet-de-sanctions-lencontre-de-la-russie?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-21"
-   },
-   {
-    "titre": "Loup : que change la révision de son statut d'espèce protégée ?",
-    "lien": "https://www.vie-publique.fr/questions-reponses/299227-loup-que-change-la-revision-de-son-statut-despece-protegee?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-18"
-   },
-   {
-    "titre": "Une IA publique de conseil en santé prévue au printemps 2027",
-    "lien": "https://www.vie-publique.fr/en-bref/305804-ia-en-sante-un-assistant-public-prevu-en-2027?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-18"
-   },
-   {
-    "titre": "Espérance de vie sans incapacité à 65 ans : 12,3 ans pour les femmes et 10,6 ans pour les hommes",
-    "lien": "https://www.vie-publique.fr/en-bref/305823-esperance-de-vie-sans-incapacite-65-ans-ou-en-est-en-2025?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-18"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
+   {
+    "titre": "Loi du 23 décembre 2026 visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
+    "lien": "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-loi-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-24"
+   },
+   {
+    "titre": "Loi du 23 décembre 2026 visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions",
+    "lien": "https://www.vie-publique.fr/loi/303979-loi-presomption-legitime-defense-police-forces-de-lordre?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-24"
+   },
+   {
+    "titre": "Loi du 23 décembre 2026 visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+    "lien": "https://www.vie-publique.fr/loi/303206-loi-violences-sexuelles-information-victimes-liberation-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-24"
+   },
+   {
+    "titre": "Loi du 23 décembre 2026 visant à mettre fin au devoir conjugal",
+    "lien": "https://www.vie-publique.fr/loi/301841-loi-fin-du-devoir-conjugal-loi-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-24"
+   },
+   {
+    "titre": "Loi du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+    "lien": "https://www.vie-publique.fr/loi/295752-loi-resilience-infrastructures-critiques-cybersecurite-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-24"
+   },
+   {
+    "titre": "Loi du 23 décembre 2026 visant à conforter la filière cinématographique en France",
+    "lien": "https://www.vie-publique.fr/loi/292986-filiere-du-cinema-loi-du-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-24"
+   },
    {
     "titre": "Projet de loi de finances pour 2027",
     "lien": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf?egn-publisher=dila_vp&egn-name=informer_rss_lois",
@@ -452,11 +482,6 @@
     "date": "2026-12-21"
    },
    {
-    "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
-    "lien": "https://www.vie-publique.fr/loi/295752-projet-de-loi-resilience-infrastructures-critiques-cybersecurite?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-21"
-   },
-   {
     "titre": "Ordonnance du 17 décembre 2026 relative au renforcement et à l'amélioration des contrôles en matière de santé et de protection des végétaux",
     "lien": "https://www.vie-publique.fr/loi/305848-controle-sante-et-protection-des-vegetaux-ordonnance-du-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-21"
@@ -470,31 +495,6 @@
     "titre": "Proposition de loi visant à renforcer les garanties de gratuité et à encadrer les tarifs du stationnement dans les parkings des hôpitaux publics",
     "lien": "https://www.vie-publique.fr/loi/301915-gratuite-des-parkings-des-hopitaux-publics-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-18"
-   },
-   {
-    "titre": "Proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions",
-    "lien": "https://www.vie-publique.fr/loi/303979-presomption-legitime-defense-police-forces-de-lordre-proposition-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-18"
-   },
-   {
-    "titre": "Projet de loi visant la relance et la décentralisation du logement",
-    "lien": "https://www.vie-publique.fr/loi/303813-relance-logement-projet-de-loi-jeanbrun?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-18"
-   },
-   {
-    "titre": "Projet de loi encadrant l'accès des mineurs aux réseaux sociaux",
-    "lien": "https://www.vie-publique.fr/loi/305805-projet-de-loi-encadrant-lacces-des-mineurs-aux-reseaux-sociaux?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-18"
-   },
-   {
-    "titre": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
-    "lien": "https://www.vie-publique.fr/loi/302735-epargne-salariale-deblocage-exceptionnel-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-18"
-   },
-   {
-    "titre": "Proposition de loi visant à mettre fin au devoir conjugal",
-    "lien": "https://www.vie-publique.fr/loi/301841-proposition-de-loi-visant-mettre-fin-au-devoir-conjugal?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-17"
    }
   ]
  },
