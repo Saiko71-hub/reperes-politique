@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T12:55+00:00",
+ "maj": "2026-12-30T12:07+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -278,10 +278,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.75,
-   "periode": "2026-12-29",
+   "periode": "2026-12-30",
    "serie": [
     [
-     "2026-12-29",
+     "2026-12-30",
      2.75
     ]
    ],
@@ -294,10 +294,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.9,
-   "periode": "2026-12-29",
+   "periode": "2026-12-30",
    "serie": [
     [
-     "2026-12-29",
+     "2026-12-30",
      2.9
     ]
    ],
@@ -377,11 +377,26 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
+   {
+    "titre": "Forêts françaises : quel avenir face au changement climatique ?",
+    "lien": "https://www.vie-publique.fr/eclairage/286488-forets-francaises-quel-avenir-face-au-changement-climatique?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-30"
+   },
+   {
+    "titre": "Finlande : violation de son espace aérien par un missile russe",
+    "lien": "https://www.vie-publique.fr/en-bref/305879-finlande-un-missile-russe-abattu-dans-son-espace-aerien?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-29"
+   },
    {
     "titre": "Enseignement supérieur : face à une \"crise profonde\", quelles pistes de réformes ?",
     "lien": "https://www.vie-publique.fr/en-bref/305856-enseignement-superieur-quelles-pistes-de-reformes?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-29"
+   },
+   {
+    "titre": "Rétrospective de l'année 2026 dans les discours publics",
+    "lien": "https://www.vie-publique.fr/discours-dans-lactualite/305874-retrospective-annee-2026-dans-les-discours-publics?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-29"
    },
    {
@@ -390,8 +405,8 @@
     "date": "2026-12-29"
    },
    {
-    "titre": "Préjudices perçus par les consommateurs : un coût de 12 milliards d'euros par an",
-    "lien": "https://www.vie-publique.fr/en-bref/305873-prejudices-la-consommation-un-cout-de-12-milliards-deuros-par?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "titre": "Préjudices perçus par les consommateurs : un coût de 12 milliards d'euros en 2025",
+    "lien": "https://www.vie-publique.fr/en-bref/305873-prejudices-la-consommation-un-cout-de-12-milliards-deuros-en-2025?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-28"
    },
    {
@@ -413,28 +428,13 @@
     "titre": "Élection présidentielle : les règles pour les parrainages des candidats",
     "lien": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-23"
-   },
-   {
-    "titre": "Pesticides : quelle mise en oeuvre de l'obligation d'information des riverains ?",
-    "lien": "https://www.vie-publique.fr/en-bref/305850-pesticides-comment-ameliorer-linformation-des-populations?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-23"
-   },
-   {
-    "titre": "Version définitive du budget 2027 : l'avis du Haut Conseil des finances publiques",
-    "lien": "https://www.vie-publique.fr/en-bref/305855-plf-et-plfss-avis-du-hcfp-du-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-23"
-   },
-   {
-    "titre": "Accord commercial UE-Inde : une volonté partagée d'autonomie stratégique ?",
-    "lien": "https://www.vie-publique.fr/en-bref/301831-accord-commercial-ue-inde-une-ambition-dautonomie-strategique?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-22"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
    {
     "titre": "Loi du 23 décembre 2026 visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
@@ -498,5 +498,7 @@
    }
   ]
  },
- "erreurs": []
+ "erreurs": [
+  "assemblee: seulement 24 députés lus, données suspectes"
+ ]
 }
