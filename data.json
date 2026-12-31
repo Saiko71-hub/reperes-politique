@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T12:07+00:00",
+ "maj": "2026-12-31T12:37+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -278,10 +278,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.75,
-   "periode": "2026-12-30",
+   "periode": "2026-12-31",
    "serie": [
     [
-     "2026-12-30",
+     "2026-12-31",
      2.75
     ]
    ],
@@ -294,10 +294,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.9,
-   "periode": "2026-12-30",
+   "periode": "2026-12-31",
    "serie": [
     [
-     "2026-12-30",
+     "2026-12-31",
      2.9
     ]
    ],
@@ -377,20 +377,25 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
+   {
+    "titre": "Frappes américaines contre Cuba : les réserves de l'UE et de l'ONU",
+    "lien": "https://www.vie-publique.fr/en-bref/305882-frappes-americaines-cuba-les-reserves-de-lue-et-de-lonu?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-30"
+   },
    {
     "titre": "Forêts françaises : quel avenir face au changement climatique ?",
     "lien": "https://www.vie-publique.fr/eclairage/286488-forets-francaises-quel-avenir-face-au-changement-climatique?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-30"
    },
    {
-    "titre": "Finlande : violation de son espace aérien par un missile russe",
+    "titre": "Finlande : une violation de son espace aérien par un missile russe",
     "lien": "https://www.vie-publique.fr/en-bref/305879-finlande-un-missile-russe-abattu-dans-son-espace-aerien?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-29"
    },
    {
-    "titre": "Enseignement supérieur : face à une \"crise profonde\", quelles pistes de réformes ?",
+    "titre": "Enseignement supérieur : les pistes de réformes proposées par la Cour des comptes",
     "lien": "https://www.vie-publique.fr/en-bref/305856-enseignement-superieur-quelles-pistes-de-reformes?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-29"
    },
@@ -423,19 +428,34 @@
     "titre": "Calendrier électoral : les dates de l'élection présidentielle 2027 sont avancées",
     "lien": "https://www.vie-publique.fr/en-bref/303896-election-presidentielle-2027-les-dates-sont-avancees?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-23"
-   },
-   {
-    "titre": "Élection présidentielle : les règles pour les parrainages des candidats",
-    "lien": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-23"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
+   {
+    "titre": "Loi de finances pour 2027",
+    "lien": "https://www.vie-publique.fr/loi/305240-budget-2027-loi-de-finances-lf-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-31"
+   },
+   {
+    "titre": "Loi de financement de la sécurité sociale pour 2027",
+    "lien": "https://www.vie-publique.fr/loi/305082-loi-de-financement-de-la-securite-sociale-lfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-31"
+   },
+   {
+    "titre": "Proposition de loi visant à reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation",
+    "lien": "https://www.vie-publique.fr/loi/301926-essais-nucleaires-reconnaissance-des-victimes-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-31"
+   },
+   {
+    "titre": "Loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+    "lien": "https://www.vie-publique.fr/loi/302735-epargne-salariale-deblocage-exceptionnel-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+    "date": "2026-12-30"
+   },
    {
     "titre": "Loi du 23 décembre 2026 visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
     "lien": "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-loi-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
@@ -467,16 +487,6 @@
     "date": "2026-12-24"
    },
    {
-    "titre": "Projet de loi de finances pour 2027",
-    "lien": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-22"
-   },
-   {
-    "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
-    "lien": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-22"
-   },
-   {
     "titre": "Ordonnance du 17 décembre 2026 relative aux mesures relevant du domaine de la loi nécessaires pour la mise en œuvre dans le droit interne des principes du code mondial antidopage et portant diverses modifications du code du sport relatives à la lutte con",
     "lien": "https://www.vie-publique.fr/loi/305852-code-mondial-antidopage-code-du-sport-ordonnance-du-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-21"
@@ -485,16 +495,6 @@
     "titre": "Ordonnance du 17 décembre 2026 relative au renforcement et à l'amélioration des contrôles en matière de santé et de protection des végétaux",
     "lien": "https://www.vie-publique.fr/loi/305848-controle-sante-et-protection-des-vegetaux-ordonnance-du-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
     "date": "2026-12-21"
-   },
-   {
-    "titre": "Projet de loi relatif à la protection des enfants",
-    "lien": "https://www.vie-publique.fr/loi/303379-protection-des-enfants-projet-de-loi-2026-ase-controle-periscolaire?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-21"
-   },
-   {
-    "titre": "Proposition de loi visant à renforcer les garanties de gratuité et à encadrer les tarifs du stationnement dans les parkings des hôpitaux publics",
-    "lien": "https://www.vie-publique.fr/loi/301915-gratuite-des-parkings-des-hopitaux-publics-proposition-de-loi?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-    "date": "2026-12-18"
    }
   ]
  },
