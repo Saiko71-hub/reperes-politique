@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T12:37+00:00",
+ "maj": "2027-01-01T13:03+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -278,10 +278,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.75,
-   "periode": "2026-12-31",
+   "periode": "2027-01-01",
    "serie": [
     [
-     "2026-12-31",
+     "2027-01-01",
      2.75
     ]
    ],
@@ -294,10 +294,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.9,
-   "periode": "2026-12-31",
+   "periode": "2027-01-01",
    "serie": [
     [
-     "2026-12-31",
+     "2027-01-01",
      2.9
     ]
    ],
@@ -377,8 +377,13 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
+   {
+    "titre": "Nappes phréatiques : des niveaux d'eau en hausse en décembre 2026",
+    "lien": "https://www.vie-publique.fr/questions-reponses/288610-nappes-phreatiques-des-niveaux-deau-en-hausse-en-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+    "date": "2026-12-31"
+   },
    {
     "titre": "Frappes américaines contre Cuba : les réserves de l'UE et de l'ONU",
     "lien": "https://www.vie-publique.fr/en-bref/305882-frappes-americaines-cuba-les-reserves-de-lue-et-de-lonu?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
@@ -423,18 +428,13 @@
     "titre": "ONU : nomination de Catherine Pollard comme Secrétaire générale par intérim",
     "lien": "https://www.vie-publique.fr/en-bref/305866-onu-nomination-de-la-secretaire-generale-par-interim?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
     "date": "2026-12-24"
-   },
-   {
-    "titre": "Calendrier électoral : les dates de l'élection présidentielle 2027 sont avancées",
-    "lien": "https://www.vie-publique.fr/en-bref/303896-election-presidentielle-2027-les-dates-sont-avancees?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-    "date": "2026-12-23"
    }
   ]
  },
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
    {
     "titre": "Loi de finances pour 2027",
