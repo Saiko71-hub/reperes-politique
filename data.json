@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T13:03+00:00",
+ "maj": "2027-01-02T11:41+00:00",
  "indicateurs": {
   "inflation": {
    "label": "Inflation sur un an",
@@ -278,10 +278,10 @@
    "unite": "%",
    "explication": "Rémunération des dépôts des banques auprès de la BCE ; c’est le principal taux directeur de la zone euro.",
    "valeur": 2.75,
-   "periode": "2027-01-01",
+   "periode": "2027-01-02",
    "serie": [
     [
-     "2027-01-01",
+     "2027-01-02",
      2.75
     ]
    ],
@@ -294,10 +294,10 @@
    "unite": "%",
    "explication": "Taux auquel les banques empruntent à la BCE pour une semaine.",
    "valeur": 2.9,
-   "periode": "2027-01-01",
+   "periode": "2027-01-02",
    "serie": [
     [
-     "2027-01-01",
+     "2027-01-02",
      2.9
     ]
    ],
@@ -377,7 +377,7 @@
  "actus": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/actualites-feeds.xml",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
    {
     "titre": "Nappes phréatiques : des niveaux d'eau en hausse en décembre 2026",
@@ -434,7 +434,7 @@
  "lois": {
   "source": "vie-publique.fr (DILA)",
   "url": "https://www.vie-publique.fr/lois-feeds.xml",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
    {
     "titre": "Loi de finances pour 2027",
